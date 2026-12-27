@@ -1,0 +1,9 @@
+pandas>=3.0
+numpy>=2.0
+openpyxl>=3.1
+scipy>=1.14
+statsmodels>=0.14
+matplotlib>=3.9
+seaborn>=0.13
+python-pptx>=1.0
+pillow>=11.0

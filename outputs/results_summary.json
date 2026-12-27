@@ -1,0 +1,2329 @@
+{
+  "audit": {
+    "file1_rows": 54,
+    "file2_rows": 54,
+    "file3_rows": 261,
+    "file1_cols": [
+      "Company",
+      "Industry",
+      "Sector",
+      "Amount(US$M)",
+      "Round(By Series)",
+      "Stage",
+      "Investors",
+      "Stake (%)",
+      "Date",
+      "Year Founded",
+      "Revenue (INR Cr)",
+      "EBITDA (INR Cr)",
+      "PAT (INR Cr)",
+      "Total Debt (INR Cr)",
+      "Cash & Cash Equ. (INR Cr)"
+    ],
+    "file3_cols": [
+      "Company",
+      "Industry",
+      "Sector",
+      "Amount(US$M)",
+      "Amount(INR Cr)",
+      "Round(By Series)",
+      "Stage",
+      "Investors",
+      "Date",
+      "Year Founded",
+      "Revenue (INR Cr)",
+      "EBITDA (INR Cr)",
+      "PAT (INR Cr)",
+      "Total Debt (INR Cr)",
+      "Cash & Cash Equ. (INR Cr)"
+    ],
+    "file1_eq_file2": true,
+    "file1_date_range": "Jan-2019 to Jun-2019",
+    "file3_date_range": "Aug-2019 to Sep-2021",
+    "rows_after_dropping_file2": 315,
+    "exact_dup_rows_dropped": 1,
+    "dropped_deals": [
+      "Shipsy (Nov-2019, Series A, US$0.7M)"
+    ],
+    "final_rows": 314,
+    "unique_companies": 254,
+    "repeat_companies": 48,
+    "unique_industries": 18,
+    "unique_raw_sectors": 220,
+    "unique_primary_sectors": 58,
+    "missing_amount_usd": 30,
+    "missing_amount_inr": 92,
+    "missing_stake": 282,
+    "missing_revenue": 121,
+    "missing_ebitda": 119,
+    "missing_pat": 119,
+    "missing_debt": 205,
+    "missing_cash": 157,
+    "total_funding_usd_m": 20512.170000000002,
+    "total_funding_usd_m_ex_jio": 10640.74,
+    "missing_months": "July 2019 (0 deals between File 1 end Jun-19 and File 3 start Aug-19)",
+    "missing_usd_but_has_inr": 0
+  },
+  "step2": {
+    "total_mentions": 1158,
+    "others_excluded": 172,
+    "named_mentions": 986,
+    "unique_named_investors": 372,
+    "top10": [
+      {
+        "Investor": "Info Edge",
+        "Deals": 41,
+        "Unique_Companies": 33,
+        "Syndicated_Amount_USM": 286.11,
+        "Disclosed_Amount_Deals": 41,
+        "Avg_Deal_Size_USM": 6.9782926829268295,
+        "Median_Deal_Size_USM": 3.44,
+        "Rank": 1,
+        "Deal_Share_Pct": 13.05732484076433
+      },
+      {
+        "Investor": "Peak XV Partners",
+        "Deals": 32,
+        "Unique_Companies": 26,
+        "Syndicated_Amount_USM": 1174.37,
+        "Disclosed_Amount_Deals": 32,
+        "Avg_Deal_Size_USM": 36.6990625,
+        "Median_Deal_Size_USM": 19.125,
+        "Rank": 2,
+        "Deal_Share_Pct": 10.191082802547772
+      },
+      {
+        "Investor": "Prosus Ventures",
+        "Deals": 23,
+        "Unique_Companies": 14,
+        "Syndicated_Amount_USM": 4971.74,
+        "Disclosed_Amount_Deals": 23,
+        "Avg_Deal_Size_USM": 216.16260869565215,
+        "Median_Deal_Size_USM": 75.0,
+        "Rank": 3,
+        "Deal_Share_Pct": 7.32484076433121
+      },
+      {
+        "Investor": "Rainmatter Capital",
+        "Deals": 23,
+        "Unique_Companies": 23,
+        "Syndicated_Amount_USM": 74.25999999999999,
+        "Disclosed_Amount_Deals": 20,
+        "Avg_Deal_Size_USM": 3.7129999999999996,
+        "Median_Deal_Size_USM": 1.3399999999999999,
+        "Rank": 4,
+        "Deal_Share_Pct": 7.32484076433121
+      },
+      {
+        "Investor": "Chiratae Ventures",
+        "Deals": 20,
+        "Unique_Companies": 15,
+        "Syndicated_Amount_USM": 772.43,
+        "Disclosed_Amount_Deals": 20,
+        "Avg_Deal_Size_USM": 38.6215,
+        "Median_Deal_Size_USM": 11.405000000000001,
+        "Rank": 5,
+        "Deal_Share_Pct": 6.369426751592357
+      },
+      {
+        "Investor": "Accel India",
+        "Deals": 19,
+        "Unique_Companies": 16,
+        "Syndicated_Amount_USM": 1526.91,
+        "Disclosed_Amount_Deals": 19,
+        "Avg_Deal_Size_USM": 80.36368421052632,
+        "Median_Deal_Size_USM": 30.0,
+        "Rank": 6,
+        "Deal_Share_Pct": 6.050955414012739
+      },
+      {
+        "Investor": "Qualcomm Ventures",
+        "Deals": 15,
+        "Unique_Companies": 12,
+        "Syndicated_Amount_USM": 10420.6,
+        "Disclosed_Amount_Deals": 15,
+        "Avg_Deal_Size_USM": 694.7066666666667,
+        "Median_Deal_Size_USM": 22.0,
+        "Rank": 7,
+        "Deal_Share_Pct": 4.777070063694268
+      },
+      {
+        "Investor": "Unilever Ventures",
+        "Deals": 13,
+        "Unique_Companies": 10,
+        "Syndicated_Amount_USM": 475.13,
+        "Disclosed_Amount_Deals": 13,
+        "Avg_Deal_Size_USM": 36.54846153846154,
+        "Median_Deal_Size_USM": 10.6,
+        "Rank": 8,
+        "Deal_Share_Pct": 4.140127388535031
+      },
+      {
+        "Investor": "Blume Ventures",
+        "Deals": 13,
+        "Unique_Companies": 9,
+        "Syndicated_Amount_USM": 224.78,
+        "Disclosed_Amount_Deals": 12,
+        "Avg_Deal_Size_USM": 18.731666666666666,
+        "Median_Deal_Size_USM": 10.3,
+        "Rank": 9,
+        "Deal_Share_Pct": 4.140127388535031
+      },
+      {
+        "Investor": "AET Fund",
+        "Deals": 13,
+        "Unique_Companies": 11,
+        "Syndicated_Amount_USM": 56.6,
+        "Disclosed_Amount_Deals": 13,
+        "Avg_Deal_Size_USM": 4.353846153846154,
+        "Median_Deal_Size_USM": 2.7,
+        "Rank": 10,
+        "Deal_Share_Pct": 4.140127388535031
+      }
+    ],
+    "ties_at_10": [
+      {
+        "Investor": "Unilever Ventures",
+        "Deals": 13,
+        "Syndicated_Amount_USM": 475.13
+      },
+      {
+        "Investor": "Blume Ventures",
+        "Deals": 13,
+        "Syndicated_Amount_USM": 224.78
+      },
+      {
+        "Investor": "AET Fund",
+        "Deals": 13,
+        "Syndicated_Amount_USM": 56.6
+      }
+    ],
+    "parent_group_sensitivity": [
+      {
+        "Investor_Group": "Info Edge",
+        "Deals": 41,
+        "Syndicated_Amount_USM": 286.11
+      },
+      {
+        "Investor_Group": "Peak XV Partners",
+        "Deals": 32,
+        "Syndicated_Amount_USM": 1174.37
+      },
+      {
+        "Investor_Group": "Prosus Ventures",
+        "Deals": 23,
+        "Syndicated_Amount_USM": 4971.74
+      },
+      {
+        "Investor_Group": "Rainmatter Capital",
+        "Deals": 23,
+        "Syndicated_Amount_USM": 74.25999999999999
+      },
+      {
+        "Investor_Group": "Accel (India + USA)",
+        "Deals": 21,
+        "Syndicated_Amount_USM": 1800.41
+      },
+      {
+        "Investor_Group": "Chiratae Ventures",
+        "Deals": 20,
+        "Syndicated_Amount_USM": 772.43
+      },
+      {
+        "Investor_Group": "Qualcomm Ventures",
+        "Deals": 15,
+        "Syndicated_Amount_USM": 10420.6
+      },
+      {
+        "Investor_Group": "Wipro (Ventures + Consumer Care)",
+        "Deals": 15,
+        "Syndicated_Amount_USM": 181.07999999999998
+      },
+      {
+        "Investor_Group": "Unilever Ventures",
+        "Deals": 13,
+        "Syndicated_Amount_USM": 475.13
+      },
+      {
+        "Investor_Group": "Blume Ventures",
+        "Deals": 13,
+        "Syndicated_Amount_USM": 224.78
+      },
+      {
+        "Investor_Group": "AET Fund",
+        "Deals": 13,
+        "Syndicated_Amount_USM": 56.6
+      },
+      {
+        "Investor_Group": "Kalaari Capital",
+        "Deals": 12,
+        "Syndicated_Amount_USM": 287.35
+      }
+    ]
+  },
+  "step3": {
+    "top10_investor_profiles": [
+      {
+        "Investor": "Info Edge",
+        "Deals": 41,
+        "Unique_Companies": 33,
+        "Top_Industry": "IT & ITES (36)",
+        "IT_ITES_Share_Pct": 87.8,
+        "N_Industries": 6,
+        "Top_3_Sectors": "Internet (12), B2B Software (11), Mobile App (8)",
+        "N_Sectors": 10,
+        "Early_Pct": 65.9,
+        "Growth_Pct": 19.5,
+        "Late_Pct": 14.6,
+        "Syndicated_USM": 286.11
+      },
+      {
+        "Investor": "Peak XV Partners",
+        "Deals": 32,
+        "Unique_Companies": 26,
+        "Top_Industry": "IT & ITES (26)",
+        "IT_ITES_Share_Pct": 81.2,
+        "N_Industries": 4,
+        "Top_3_Sectors": "Mobile App (11), Internet (9), B2B Software (4)",
+        "N_Sectors": 8,
+        "Early_Pct": 43.8,
+        "Growth_Pct": 56.2,
+        "Late_Pct": 0.0,
+        "Syndicated_USM": 1174.37
+      },
+      {
+        "Investor": "Prosus Ventures",
+        "Deals": 23,
+        "Unique_Companies": 14,
+        "Top_Industry": "IT & ITES (19)",
+        "IT_ITES_Share_Pct": 82.6,
+        "N_Industries": 3,
+        "Top_3_Sectors": "Internet (7), Mobile App (6), E-Commerce (6)",
+        "N_Sectors": 6,
+        "Early_Pct": 30.4,
+        "Growth_Pct": 69.6,
+        "Late_Pct": 0.0,
+        "Syndicated_USM": 4971.74
+      },
+      {
+        "Investor": "Rainmatter Capital",
+        "Deals": 23,
+        "Unique_Companies": 23,
+        "Top_Industry": "IT & ITES (18)",
+        "IT_ITES_Share_Pct": 78.3,
+        "N_Industries": 5,
+        "Top_3_Sectors": "Internet (13), B2B Software (4), Packaged Foods (2)",
+        "N_Sectors": 7,
+        "Early_Pct": 73.9,
+        "Growth_Pct": 17.4,
+        "Late_Pct": 4.3,
+        "Syndicated_USM": 74.26
+      },
+      {
+        "Investor": "Chiratae Ventures",
+        "Deals": 20,
+        "Unique_Companies": 15,
+        "Top_Industry": "IT & ITES (16)",
+        "IT_ITES_Share_Pct": 80.0,
+        "N_Industries": 3,
+        "Top_3_Sectors": "B2B Software (7), Mobile App (4), Internet (3)",
+        "N_Sectors": 6,
+        "Early_Pct": 25.0,
+        "Growth_Pct": 60.0,
+        "Late_Pct": 15.0,
+        "Syndicated_USM": 772.43
+      },
+      {
+        "Investor": "Accel India",
+        "Deals": 19,
+        "Unique_Companies": 16,
+        "Top_Industry": "IT & ITES (13)",
+        "IT_ITES_Share_Pct": 68.4,
+        "N_Industries": 5,
+        "Top_3_Sectors": "Internet (5), B2B Software (4), Scooter Rentals (2)",
+        "N_Sectors": 10,
+        "Early_Pct": 21.1,
+        "Growth_Pct": 73.7,
+        "Late_Pct": 5.3,
+        "Syndicated_USM": 1526.91
+      },
+      {
+        "Investor": "Qualcomm Ventures",
+        "Deals": 15,
+        "Unique_Companies": 12,
+        "Top_Industry": "IT & ITES (9)",
+        "IT_ITES_Share_Pct": 60.0,
+        "N_Industries": 5,
+        "Top_3_Sectors": "B2B Software (5), Scooter Rentals (3), IT Products (2)",
+        "N_Sectors": 8,
+        "Early_Pct": 13.3,
+        "Growth_Pct": 73.3,
+        "Late_Pct": 6.7,
+        "Syndicated_USM": 10420.6
+      },
+      {
+        "Investor": "Unilever Ventures",
+        "Deals": 13,
+        "Unique_Companies": 10,
+        "Top_Industry": "IT & ITES (9)",
+        "IT_ITES_Share_Pct": 69.2,
+        "N_Industries": 3,
+        "Top_3_Sectors": "Mobile App (5), Personal Care (2), Wellness (2)",
+        "N_Sectors": 6,
+        "Early_Pct": 38.5,
+        "Growth_Pct": 61.5,
+        "Late_Pct": 0.0,
+        "Syndicated_USM": 475.13
+      },
+      {
+        "Investor": "Blume Ventures",
+        "Deals": 13,
+        "Unique_Companies": 9,
+        "Top_Industry": "IT & ITES (12)",
+        "IT_ITES_Share_Pct": 92.3,
+        "N_Industries": 2,
+        "Top_3_Sectors": "Mobile App (4), E-Commerce (3), Internet (3)",
+        "N_Sectors": 5,
+        "Early_Pct": 30.8,
+        "Growth_Pct": 69.2,
+        "Late_Pct": 0.0,
+        "Syndicated_USM": 224.78
+      },
+      {
+        "Investor": "AET Fund",
+        "Deals": 13,
+        "Unique_Companies": 11,
+        "Top_Industry": "IT & ITES (11)",
+        "IT_ITES_Share_Pct": 84.6,
+        "N_Industries": 3,
+        "Top_3_Sectors": "Mobile App (8), Internet (2), Apparel & Accessories (1)",
+        "N_Sectors": 5,
+        "Early_Pct": 84.6,
+        "Growth_Pct": 15.4,
+        "Late_Pct": 0.0,
+        "Syndicated_USM": 56.6
+      }
+    ],
+    "top10_sectors_by_deals": [
+      {
+        "Primary_Sector": "Internet",
+        "Deals": 66,
+        "Unique_Companies": 58,
+        "Total_Funding_USM": 1049.7,
+        "Disclosed_Deals": 60,
+        "Avg_Funding_USM": 17.495,
+        "Median_Funding_USM": 9.135,
+        "Deal_Share_Pct": 21.019108280254777,
+        "Funding_Share_Pct": 5.117449787126374
+      },
+      {
+        "Primary_Sector": "B2B Software",
+        "Deals": 65,
+        "Unique_Companies": 53,
+        "Total_Funding_USM": 1533.16,
+        "Disclosed_Deals": 62,
+        "Avg_Funding_USM": 24.728387096774195,
+        "Median_Funding_USM": 8.0,
+        "Deal_Share_Pct": 20.70063694267516,
+        "Funding_Share_Pct": 7.474392031657303
+      },
+      {
+        "Primary_Sector": "Mobile App",
+        "Deals": 52,
+        "Unique_Companies": 39,
+        "Total_Funding_USM": 2164.39,
+        "Disclosed_Deals": 50,
+        "Avg_Funding_USM": 43.2878,
+        "Median_Funding_USM": 7.0,
+        "Deal_Share_Pct": 16.560509554140125,
+        "Funding_Share_Pct": 10.551735871923837
+      },
+      {
+        "Primary_Sector": "E-Commerce",
+        "Deals": 30,
+        "Unique_Companies": 18,
+        "Total_Funding_USM": 2499.54,
+        "Disclosed_Deals": 30,
+        "Avg_Funding_USM": 83.318,
+        "Median_Funding_USM": 13.3,
+        "Deal_Share_Pct": 9.554140127388536,
+        "Funding_Share_Pct": 12.185643937233358
+      },
+      {
+        "Primary_Sector": "IT Products",
+        "Deals": 14,
+        "Unique_Companies": 12,
+        "Total_Funding_USM": 204.46,
+        "Disclosed_Deals": 11,
+        "Avg_Funding_USM": 18.58727272727273,
+        "Median_Funding_USM": 5.0,
+        "Deal_Share_Pct": 4.45859872611465,
+        "Funding_Share_Pct": 0.9967741101989697
+      },
+      {
+        "Primary_Sector": "Personal Care",
+        "Deals": 6,
+        "Unique_Companies": 4,
+        "Total_Funding_USM": 98.85,
+        "Disclosed_Deals": 6,
+        "Avg_Funding_USM": 16.474999999999998,
+        "Median_Funding_USM": 11.0,
+        "Deal_Share_Pct": 1.910828025477707,
+        "Funding_Share_Pct": 0.4819090325401944
+      },
+      {
+        "Primary_Sector": "Logistics Services",
+        "Deals": 5,
+        "Unique_Companies": 4,
+        "Total_Funding_USM": 590.0699999999999,
+        "Disclosed_Deals": 5,
+        "Avg_Funding_USM": 118.01399999999998,
+        "Median_Funding_USM": 60.0,
+        "Deal_Share_Pct": 1.5923566878980893,
+        "Funding_Share_Pct": 2.876682476793045
+      },
+      {
+        "Primary_Sector": "Packaged Foods",
+        "Deals": 5,
+        "Unique_Companies": 3,
+        "Total_Funding_USM": 29.66,
+        "Disclosed_Deals": 4,
+        "Avg_Funding_USM": 7.415,
+        "Median_Funding_USM": 2.995,
+        "Deal_Share_Pct": 1.5923566878980893,
+        "Funding_Share_Pct": 0.14459708553507503
+      },
+      {
+        "Primary_Sector": "Equipment",
+        "Deals": 4,
+        "Unique_Companies": 3,
+        "Total_Funding_USM": 12.6,
+        "Disclosed_Deals": 2,
+        "Avg_Funding_USM": 6.3,
+        "Median_Funding_USM": 6.3,
+        "Deal_Share_Pct": 1.2738853503184715,
+        "Funding_Share_Pct": 0.06142694800208851
+      },
+      {
+        "Primary_Sector": "Biotech",
+        "Deals": 4,
+        "Unique_Companies": 4,
+        "Total_Funding_USM": 2.32,
+        "Disclosed_Deals": 1,
+        "Avg_Funding_USM": 2.32,
+        "Median_Funding_USM": 2.32,
+        "Deal_Share_Pct": 1.2738853503184715,
+        "Funding_Share_Pct": 0.01131035867974963
+      }
+    ],
+    "top10_sectors_by_funding": [
+      {
+        "Primary_Sector": "Mobile Services",
+        "Deals": 1,
+        "Unique_Companies": 1,
+        "Total_Funding_USM": 9871.43,
+        "Disclosed_Deals": 1,
+        "Avg_Funding_USM": 9871.43,
+        "Median_Funding_USM": 9871.43,
+        "Deal_Share_Pct": 0.3184713375796179,
+        "Funding_Share_Pct": 48.12474740605211
+      },
+      {
+        "Primary_Sector": "E-Commerce",
+        "Deals": 30,
+        "Unique_Companies": 18,
+        "Total_Funding_USM": 2499.54,
+        "Disclosed_Deals": 30,
+        "Avg_Funding_USM": 83.318,
+        "Median_Funding_USM": 13.3,
+        "Deal_Share_Pct": 9.554140127388536,
+        "Funding_Share_Pct": 12.185643937233358
+      },
+      {
+        "Primary_Sector": "Mobile App",
+        "Deals": 52,
+        "Unique_Companies": 39,
+        "Total_Funding_USM": 2164.39,
+        "Disclosed_Deals": 50,
+        "Avg_Funding_USM": 43.2878,
+        "Median_Funding_USM": 7.0,
+        "Deal_Share_Pct": 16.560509554140125,
+        "Funding_Share_Pct": 10.551735871923837
+      },
+      {
+        "Primary_Sector": "B2B Software",
+        "Deals": 65,
+        "Unique_Companies": 53,
+        "Total_Funding_USM": 1533.16,
+        "Disclosed_Deals": 62,
+        "Avg_Funding_USM": 24.728387096774195,
+        "Median_Funding_USM": 8.0,
+        "Deal_Share_Pct": 20.70063694267516,
+        "Funding_Share_Pct": 7.474392031657303
+      },
+      {
+        "Primary_Sector": "Test Preparation",
+        "Deals": 1,
+        "Unique_Companies": 1,
+        "Total_Funding_USM": 1399.0,
+        "Disclosed_Deals": 1,
+        "Avg_Funding_USM": 1399.0,
+        "Median_Funding_USM": 1399.0,
+        "Deal_Share_Pct": 0.3184713375796179,
+        "Funding_Share_Pct": 6.82034129007316
+      },
+      {
+        "Primary_Sector": "Internet",
+        "Deals": 66,
+        "Unique_Companies": 58,
+        "Total_Funding_USM": 1049.7,
+        "Disclosed_Deals": 60,
+        "Avg_Funding_USM": 17.495,
+        "Median_Funding_USM": 9.135,
+        "Deal_Share_Pct": 21.019108280254777,
+        "Funding_Share_Pct": 5.117449787126374
+      },
+      {
+        "Primary_Sector": "Logistics Services",
+        "Deals": 5,
+        "Unique_Companies": 4,
+        "Total_Funding_USM": 590.0699999999999,
+        "Disclosed_Deals": 5,
+        "Avg_Funding_USM": 118.01399999999998,
+        "Median_Funding_USM": 60.0,
+        "Deal_Share_Pct": 1.5923566878980893,
+        "Funding_Share_Pct": 2.876682476793045
+      },
+      {
+        "Primary_Sector": "Wellness",
+        "Deals": 3,
+        "Unique_Companies": 2,
+        "Total_Funding_USM": 231.5,
+        "Disclosed_Deals": 3,
+        "Avg_Funding_USM": 77.16666666666667,
+        "Median_Funding_USM": 110.6,
+        "Deal_Share_Pct": 0.9554140127388535,
+        "Funding_Share_Pct": 1.1285982906732928
+      },
+      {
+        "Primary_Sector": "IT Products",
+        "Deals": 14,
+        "Unique_Companies": 12,
+        "Total_Funding_USM": 204.46,
+        "Disclosed_Deals": 11,
+        "Avg_Funding_USM": 18.58727272727273,
+        "Median_Funding_USM": 5.0,
+        "Deal_Share_Pct": 4.45859872611465,
+        "Funding_Share_Pct": 0.9967741101989697
+      },
+      {
+        "Primary_Sector": "Scooter Rentals",
+        "Deals": 3,
+        "Unique_Companies": 1,
+        "Total_Funding_USM": 172.8,
+        "Disclosed_Deals": 3,
+        "Avg_Funding_USM": 57.6,
+        "Median_Funding_USM": 72.95,
+        "Deal_Share_Pct": 0.9554140127388535,
+        "Funding_Share_Pct": 0.8424267154572139
+      }
+    ],
+    "top10_industries": [
+      {
+        "Industry": "IT & ITES",
+        "Deals": 236,
+        "Unique_Companies": 189,
+        "Total_Funding_USM": 7578.6,
+        "Median_Funding_USM": 7.78,
+        "Deal_Share_Pct": 75.15923566878982
+      },
+      {
+        "Industry": "Healthcare & Life Sciences",
+        "Deals": 13,
+        "Unique_Companies": 12,
+        "Total_Funding_USM": 279.71,
+        "Median_Funding_USM": 7.855,
+        "Deal_Share_Pct": 4.140127388535031
+      },
+      {
+        "Industry": "FMCG",
+        "Deals": 11,
+        "Unique_Companies": 7,
+        "Total_Funding_USM": 128.51,
+        "Median_Funding_USM": 6.140000000000001,
+        "Deal_Share_Pct": 3.5031847133757963
+      },
+      {
+        "Industry": "Energy",
+        "Deals": 9,
+        "Unique_Companies": 8,
+        "Total_Funding_USM": 37.94,
+        "Median_Funding_USM": 6.35,
+        "Deal_Share_Pct": 2.8662420382165608
+      },
+      {
+        "Industry": "Travel & Transport",
+        "Deals": 8,
+        "Unique_Companies": 5,
+        "Total_Funding_USM": 251.35999999999999,
+        "Median_Funding_USM": 21.244999999999997,
+        "Deal_Share_Pct": 2.547770700636943
+      },
+      {
+        "Industry": "Education",
+        "Deals": 5,
+        "Unique_Companies": 4,
+        "Total_Funding_USM": 1555.82,
+        "Median_Funding_USM": 31.62,
+        "Deal_Share_Pct": 1.5923566878980893
+      },
+      {
+        "Industry": "Shipping & Logistics",
+        "Deals": 5,
+        "Unique_Companies": 4,
+        "Total_Funding_USM": 590.0699999999999,
+        "Median_Funding_USM": 60.0,
+        "Deal_Share_Pct": 1.5923566878980893
+      },
+      {
+        "Industry": "BFSI",
+        "Deals": 5,
+        "Unique_Companies": 5,
+        "Total_Funding_USM": 145.0,
+        "Median_Funding_USM": 38.425,
+        "Deal_Share_Pct": 1.5923566878980893
+      },
+      {
+        "Industry": "Other Services",
+        "Deals": 5,
+        "Unique_Companies": 4,
+        "Total_Funding_USM": 7.08,
+        "Median_Funding_USM": 0.72,
+        "Deal_Share_Pct": 1.5923566878980893
+      },
+      {
+        "Industry": "Manufacturing",
+        "Deals": 4,
+        "Unique_Companies": 4,
+        "Total_Funding_USM": 2.66,
+        "Median_Funding_USM": 0.42500000000000004,
+        "Deal_Share_Pct": 1.2738853503184715
+      }
+    ],
+    "top10_inv_sectors": [
+      {
+        "Primary_Sector": "Internet",
+        "Investor_Deal_Links": 57,
+        "Unique_Deals": 42
+      },
+      {
+        "Primary_Sector": "Mobile App",
+        "Investor_Deal_Links": 50,
+        "Unique_Deals": 36
+      },
+      {
+        "Primary_Sector": "B2B Software",
+        "Investor_Deal_Links": 39,
+        "Unique_Deals": 33
+      },
+      {
+        "Primary_Sector": "E-Commerce",
+        "Investor_Deal_Links": 19,
+        "Unique_Deals": 15
+      },
+      {
+        "Primary_Sector": "Scooter Rentals",
+        "Investor_Deal_Links": 9,
+        "Unique_Deals": 3
+      },
+      {
+        "Primary_Sector": "Wellness",
+        "Investor_Deal_Links": 6,
+        "Unique_Deals": 3
+      },
+      {
+        "Primary_Sector": "Personal Care",
+        "Investor_Deal_Links": 5,
+        "Unique_Deals": 4
+      },
+      {
+        "Primary_Sector": "Logistics Services",
+        "Investor_Deal_Links": 3,
+        "Unique_Deals": 3
+      },
+      {
+        "Primary_Sector": "IT Products",
+        "Investor_Deal_Links": 2,
+        "Unique_Deals": 2
+      },
+      {
+        "Primary_Sector": "K-12",
+        "Investor_Deal_Links": 2,
+        "Unique_Deals": 2
+      }
+    ],
+    "inv_industry_matrix": {
+      "BFSI": {
+        "Info Edge": 0,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 0,
+        "Accel India": 1,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Education": {
+        "Info Edge": 1,
+        "Peak XV Partners": 3,
+        "Prosus Ventures": 2,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 0,
+        "Accel India": 0,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Energy": {
+        "Info Edge": 0,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 1,
+        "Chiratae Ventures": 0,
+        "Accel India": 0,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "FMCG": {
+        "Info Edge": 1,
+        "Peak XV Partners": 1,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 2,
+        "Chiratae Ventures": 0,
+        "Accel India": 1,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 2,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Food & Beverages": {
+        "Info Edge": 0,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 0,
+        "Accel India": 0,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 1
+      },
+      "Healthcare & Life Sciences": {
+        "Info Edge": 0,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 1,
+        "Chiratae Ventures": 2,
+        "Accel India": 2,
+        "Qualcomm Ventures": 1,
+        "Unilever Ventures": 2,
+        "Blume Ventures": 1,
+        "AET Fund": 0
+      },
+      "IT & ITES": {
+        "Info Edge": 36,
+        "Peak XV Partners": 26,
+        "Prosus Ventures": 19,
+        "Rainmatter Capital": 18,
+        "Chiratae Ventures": 16,
+        "Accel India": 13,
+        "Qualcomm Ventures": 9,
+        "Unilever Ventures": 9,
+        "Blume Ventures": 12,
+        "AET Fund": 11
+      },
+      "Manufacturing": {
+        "Info Edge": 0,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 1,
+        "Chiratae Ventures": 0,
+        "Accel India": 0,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Media & Entertainment": {
+        "Info Edge": 1,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 0,
+        "Accel India": 0,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Other Services": {
+        "Info Edge": 1,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 0,
+        "Accel India": 0,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Retail": {
+        "Info Edge": 0,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 0,
+        "Accel India": 0,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 1
+      },
+      "Shipping & Logistics": {
+        "Info Edge": 0,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 2,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 0,
+        "Accel India": 0,
+        "Qualcomm Ventures": 1,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Telecom": {
+        "Info Edge": 0,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 0,
+        "Accel India": 0,
+        "Qualcomm Ventures": 1,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Travel & Transport": {
+        "Info Edge": 1,
+        "Peak XV Partners": 2,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 2,
+        "Accel India": 2,
+        "Qualcomm Ventures": 3,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      }
+    },
+    "inv_sector_top8_matrix": {
+      "Internet": {
+        "Info Edge": 12,
+        "Peak XV Partners": 9,
+        "Prosus Ventures": 7,
+        "Rainmatter Capital": 13,
+        "Chiratae Ventures": 3,
+        "Accel India": 5,
+        "Qualcomm Ventures": 1,
+        "Unilever Ventures": 2,
+        "Blume Ventures": 3,
+        "AET Fund": 2
+      },
+      "Mobile App": {
+        "Info Edge": 8,
+        "Peak XV Partners": 11,
+        "Prosus Ventures": 6,
+        "Rainmatter Capital": 1,
+        "Chiratae Ventures": 4,
+        "Accel India": 2,
+        "Qualcomm Ventures": 1,
+        "Unilever Ventures": 5,
+        "Blume Ventures": 4,
+        "AET Fund": 8
+      },
+      "B2B Software": {
+        "Info Edge": 11,
+        "Peak XV Partners": 4,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 4,
+        "Chiratae Ventures": 7,
+        "Accel India": 4,
+        "Qualcomm Ventures": 5,
+        "Unilever Ventures": 1,
+        "Blume Ventures": 2,
+        "AET Fund": 1
+      },
+      "E-Commerce": {
+        "Info Edge": 4,
+        "Peak XV Partners": 2,
+        "Prosus Ventures": 6,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 2,
+        "Accel India": 1,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 1,
+        "Blume Ventures": 3,
+        "AET Fund": 0
+      },
+      "Scooter Rentals": {
+        "Info Edge": 0,
+        "Peak XV Partners": 2,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 2,
+        "Accel India": 2,
+        "Qualcomm Ventures": 3,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Wellness": {
+        "Info Edge": 0,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 1,
+        "Chiratae Ventures": 2,
+        "Accel India": 1,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 2,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Personal Care": {
+        "Info Edge": 1,
+        "Peak XV Partners": 1,
+        "Prosus Ventures": 0,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 0,
+        "Accel India": 1,
+        "Qualcomm Ventures": 0,
+        "Unilever Ventures": 2,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      },
+      "Logistics Services": {
+        "Info Edge": 0,
+        "Peak XV Partners": 0,
+        "Prosus Ventures": 2,
+        "Rainmatter Capital": 0,
+        "Chiratae Ventures": 0,
+        "Accel India": 0,
+        "Qualcomm Ventures": 1,
+        "Unilever Ventures": 0,
+        "Blume Ventures": 0,
+        "AET Fund": 0
+      }
+    }
+  },
+  "step4": {
+    "overall_age": {
+      "mean": 5.65,
+      "median": 5.0,
+      "std": 4.08,
+      "min": 0,
+      "max": 25
+    },
+    "overall_corr": {
+      "n_sequenced": 297,
+      "pearson_r": 0.4974,
+      "pearson_p": 5.680790905884694e-20,
+      "spearman_rho": 0.5657,
+      "spearman_p": 1.5933749305175298e-26,
+      "stage_spearman_rho": 0.7411,
+      "stage_spearman_p": 1.041222126587896e-54
+    },
+    "age_by_industry": [
+      {
+        "Industry": "IT & ITES",
+        "N_Deals": 236,
+        "Mean_Age": 5.37,
+        "Median_Age": 5.0,
+        "SD_Age": 3.92,
+        "Min_Age": 0,
+        "Max_Age": 25
+      },
+      {
+        "Industry": "Healthcare & Life Sciences",
+        "N_Deals": 13,
+        "Mean_Age": 5.23,
+        "Median_Age": 4.0,
+        "SD_Age": 5.67,
+        "Min_Age": 0,
+        "Max_Age": 23
+      },
+      {
+        "Industry": "FMCG",
+        "N_Deals": 11,
+        "Mean_Age": 7.18,
+        "Median_Age": 6.0,
+        "SD_Age": 5.51,
+        "Min_Age": 1,
+        "Max_Age": 16
+      },
+      {
+        "Industry": "Energy",
+        "N_Deals": 9,
+        "Mean_Age": 7.33,
+        "Median_Age": 7.0,
+        "SD_Age": 4.58,
+        "Min_Age": 2,
+        "Max_Age": 14
+      },
+      {
+        "Industry": "Travel & Transport",
+        "N_Deals": 8,
+        "Mean_Age": 5.25,
+        "Median_Age": 5.5,
+        "SD_Age": 1.98,
+        "Min_Age": 2,
+        "Max_Age": 8
+      },
+      {
+        "Industry": "Education",
+        "N_Deals": 5,
+        "Mean_Age": 8.6,
+        "Median_Age": 10.0,
+        "SD_Age": 2.61,
+        "Min_Age": 4,
+        "Max_Age": 10
+      },
+      {
+        "Industry": "BFSI",
+        "N_Deals": 5,
+        "Mean_Age": 8.4,
+        "Median_Age": 9.0,
+        "SD_Age": 3.78,
+        "Min_Age": 4,
+        "Max_Age": 12
+      },
+      {
+        "Industry": "Other Services",
+        "N_Deals": 5,
+        "Mean_Age": 9.2,
+        "Median_Age": 9.0,
+        "SD_Age": 2.28,
+        "Min_Age": 7,
+        "Max_Age": 13
+      },
+      {
+        "Industry": "Shipping & Logistics",
+        "N_Deals": 5,
+        "Mean_Age": 5.0,
+        "Median_Age": 5.0,
+        "SD_Age": 1.87,
+        "Min_Age": 3,
+        "Max_Age": 8
+      },
+      {
+        "Industry": "Manufacturing",
+        "N_Deals": 4,
+        "Mean_Age": 2.25,
+        "Median_Age": 2.5,
+        "SD_Age": 0.96,
+        "Min_Age": 1,
+        "Max_Age": 3
+      },
+      {
+        "Industry": "Retail",
+        "N_Deals": 3,
+        "Mean_Age": 2.0,
+        "Median_Age": 2.0,
+        "SD_Age": 2.0,
+        "Min_Age": 0,
+        "Max_Age": 4
+      },
+      {
+        "Industry": "Engg. & Construction",
+        "N_Deals": 2,
+        "Mean_Age": 4.0,
+        "Median_Age": 4.0,
+        "SD_Age": 1.41,
+        "Min_Age": 3,
+        "Max_Age": 5
+      },
+      {
+        "Industry": "Agri-business",
+        "N_Deals": 2,
+        "Mean_Age": 6.0,
+        "Median_Age": 6.0,
+        "SD_Age": 2.83,
+        "Min_Age": 4,
+        "Max_Age": 8
+      },
+      {
+        "Industry": "Sports & Fitness",
+        "N_Deals": 2,
+        "Mean_Age": 9.0,
+        "Median_Age": 9.0,
+        "SD_Age": 7.07,
+        "Min_Age": 4,
+        "Max_Age": 14
+      },
+      {
+        "Industry": "Food & Beverages",
+        "N_Deals": 1,
+        "Mean_Age": 4.0,
+        "Median_Age": 4.0,
+        "SD_Age": NaN,
+        "Min_Age": 4,
+        "Max_Age": 4
+      },
+      {
+        "Industry": "Media & Entertainment",
+        "N_Deals": 1,
+        "Mean_Age": 17.0,
+        "Median_Age": 17.0,
+        "SD_Age": NaN,
+        "Min_Age": 17,
+        "Max_Age": 17
+      },
+      {
+        "Industry": "Telecom",
+        "N_Deals": 1,
+        "Mean_Age": 13.0,
+        "Median_Age": 13.0,
+        "SD_Age": NaN,
+        "Min_Age": 13,
+        "Max_Age": 13
+      },
+      {
+        "Industry": "Advertising & Marketing",
+        "N_Deals": 1,
+        "Mean_Age": 8.0,
+        "Median_Age": 8.0,
+        "SD_Age": NaN,
+        "Min_Age": 8,
+        "Max_Age": 8
+      }
+    ],
+    "age_by_sector_top12": [
+      {
+        "Primary_Sector": "Internet",
+        "N_Deals": 66,
+        "Mean_Age": 4.85,
+        "Median_Age": 4.0,
+        "SD_Age": 3.95,
+        "Min_Age": 0,
+        "Max_Age": 22
+      },
+      {
+        "Primary_Sector": "B2B Software",
+        "N_Deals": 65,
+        "Mean_Age": 5.94,
+        "Median_Age": 5.0,
+        "SD_Age": 4.82,
+        "Min_Age": 0,
+        "Max_Age": 25
+      },
+      {
+        "Primary_Sector": "Mobile App",
+        "N_Deals": 52,
+        "Mean_Age": 4.33,
+        "Median_Age": 4.0,
+        "SD_Age": 2.54,
+        "Min_Age": 0,
+        "Max_Age": 13
+      },
+      {
+        "Primary_Sector": "E-Commerce",
+        "N_Deals": 30,
+        "Mean_Age": 5.93,
+        "Median_Age": 6.0,
+        "SD_Age": 2.52,
+        "Min_Age": 1,
+        "Max_Age": 10
+      },
+      {
+        "Primary_Sector": "IT Products",
+        "N_Deals": 14,
+        "Mean_Age": 6.29,
+        "Median_Age": 5.5,
+        "SD_Age": 3.02,
+        "Min_Age": 3,
+        "Max_Age": 13
+      },
+      {
+        "Primary_Sector": "Personal Care",
+        "N_Deals": 6,
+        "Mean_Age": 6.17,
+        "Median_Age": 5.0,
+        "SD_Age": 5.08,
+        "Min_Age": 2,
+        "Max_Age": 16
+      },
+      {
+        "Primary_Sector": "Logistics Services",
+        "N_Deals": 5,
+        "Mean_Age": 5.0,
+        "Median_Age": 5.0,
+        "SD_Age": 1.87,
+        "Min_Age": 3,
+        "Max_Age": 8
+      },
+      {
+        "Primary_Sector": "Packaged Foods",
+        "N_Deals": 5,
+        "Mean_Age": 8.4,
+        "Median_Age": 12.0,
+        "SD_Age": 6.35,
+        "Min_Age": 1,
+        "Max_Age": 14
+      },
+      {
+        "Primary_Sector": "Biotech",
+        "N_Deals": 4,
+        "Mean_Age": 3.75,
+        "Median_Age": 4.0,
+        "SD_Age": 2.06,
+        "Min_Age": 1,
+        "Max_Age": 6
+      },
+      {
+        "Primary_Sector": "Equipment",
+        "N_Deals": 4,
+        "Mean_Age": 8.5,
+        "Median_Age": 8.5,
+        "SD_Age": 5.8,
+        "Min_Age": 3,
+        "Max_Age": 14
+      },
+      {
+        "Primary_Sector": "Scooter Rentals",
+        "N_Deals": 3,
+        "Mean_Age": 5.33,
+        "Median_Age": 5.0,
+        "SD_Age": 0.58,
+        "Min_Age": 5,
+        "Max_Age": 6
+      },
+      {
+        "Primary_Sector": "IT Services",
+        "N_Deals": 3,
+        "Mean_Age": 4.0,
+        "Median_Age": 4.0,
+        "SD_Age": 1.0,
+        "Min_Age": 3,
+        "Max_Age": 5
+      }
+    ],
+    "corr_by_sector": [
+      {
+        "Primary_Sector": "Internet",
+        "N_Sequenced": 64,
+        "Mean_Age": 4.44,
+        "Median_Age": 4.0,
+        "Mean_Round_Order": 3.08,
+        "Pearson_r": 0.4993,
+        "Pearson_p": 0.0,
+        "Spearman_rho": 0.4982,
+        "Spearman_p": 0.0
+      },
+      {
+        "Primary_Sector": "B2B Software",
+        "N_Sequenced": 63,
+        "Mean_Age": 5.98,
+        "Median_Age": 5.0,
+        "Mean_Round_Order": 3.32,
+        "Pearson_r": 0.519,
+        "Pearson_p": 0.0,
+        "Spearman_rho": 0.5924,
+        "Spearman_p": 0.0
+      },
+      {
+        "Primary_Sector": "Mobile App",
+        "N_Sequenced": 51,
+        "Mean_Age": 4.39,
+        "Median_Age": 4.0,
+        "Mean_Round_Order": 3.37,
+        "Pearson_r": 0.6968,
+        "Pearson_p": 0.0,
+        "Spearman_rho": 0.6824,
+        "Spearman_p": 0.0
+      },
+      {
+        "Primary_Sector": "E-Commerce",
+        "N_Sequenced": 29,
+        "Mean_Age": 5.83,
+        "Median_Age": 6.0,
+        "Mean_Round_Order": 5.17,
+        "Pearson_r": 0.5642,
+        "Pearson_p": 0.0014,
+        "Spearman_rho": 0.4954,
+        "Spearman_p": 0.0063
+      },
+      {
+        "Primary_Sector": "IT Products",
+        "N_Sequenced": 14,
+        "Mean_Age": 6.29,
+        "Median_Age": 5.5,
+        "Mean_Round_Order": 2.86,
+        "Pearson_r": 0.4865,
+        "Pearson_p": 0.0777,
+        "Spearman_rho": 0.5381,
+        "Spearman_p": 0.0472
+      },
+      {
+        "Primary_Sector": "Personal Care",
+        "N_Sequenced": 6,
+        "Mean_Age": 6.17,
+        "Median_Age": 5.0,
+        "Mean_Round_Order": 4.67,
+        "Pearson_r": 0.9329,
+        "Pearson_p": 0.0066,
+        "Spearman_rho": 0.9393,
+        "Spearman_p": 0.0054
+      },
+      {
+        "Primary_Sector": "Logistics Services",
+        "N_Sequenced": 5,
+        "Mean_Age": 5.0,
+        "Median_Age": 5.0,
+        "Mean_Round_Order": 6.0,
+        "Pearson_r": 0.3563,
+        "Pearson_p": 0.5561,
+        "Spearman_rho": 0.5,
+        "Spearman_p": 0.391
+      },
+      {
+        "Primary_Sector": "Biotech",
+        "N_Sequenced": 4,
+        "Mean_Age": 3.75,
+        "Median_Age": 4.0,
+        "Mean_Round_Order": 0.5,
+        "Pearson_r": 0.7276,
+        "Pearson_p": 0.2724,
+        "Spearman_rho": 0.8165,
+        "Spearman_p": 0.1835
+      },
+      {
+        "Primary_Sector": "Equipment",
+        "N_Sequenced": 4,
+        "Mean_Age": 8.5,
+        "Median_Age": 8.5,
+        "Mean_Round_Order": 5.0,
+        "Pearson_r": 0.9846,
+        "Pearson_p": 0.0154,
+        "Spearman_rho": 0.9487,
+        "Spearman_p": 0.0513
+      },
+      {
+        "Primary_Sector": "Packaged Foods",
+        "N_Sequenced": 4,
+        "Mean_Age": 7.0,
+        "Median_Age": 7.0,
+        "Mean_Round_Order": 3.0,
+        "Pearson_r": 0.9959,
+        "Pearson_p": 0.0041,
+        "Spearman_rho": 0.8944,
+        "Spearman_p": 0.1056
+      },
+      {
+        "Primary_Sector": "Distribution",
+        "N_Sequenced": 3,
+        "Mean_Age": 8.67,
+        "Median_Age": 9.0,
+        "Mean_Round_Order": 3.67,
+        "Pearson_r": 0.5,
+        "Pearson_p": 0.6667,
+        "Spearman_rho": 0.5,
+        "Spearman_p": 0.6667
+      },
+      {
+        "Primary_Sector": "IT Services",
+        "N_Sequenced": 3,
+        "Mean_Age": 4.0,
+        "Median_Age": 4.0,
+        "Mean_Round_Order": 2.0,
+        "Pearson_r": -1.0,
+        "Pearson_p": 0.0,
+        "Spearman_rho": -1.0,
+        "Spearman_p": 0.0
+      },
+      {
+        "Primary_Sector": "Renewable Power Projects",
+        "N_Sequenced": 3,
+        "Mean_Age": 5.33,
+        "Median_Age": 6.0,
+        "Mean_Round_Order": 2.0,
+        "Pearson_r": 0.3273,
+        "Pearson_p": 0.7877,
+        "Spearman_rho": 0.5,
+        "Spearman_p": 0.6667
+      },
+      {
+        "Primary_Sector": "Scooter Rentals",
+        "N_Sequenced": 3,
+        "Mean_Age": 5.33,
+        "Median_Age": 5.0,
+        "Mean_Round_Order": 5.67,
+        "Pearson_r": 0.7559,
+        "Pearson_p": 0.4544,
+        "Spearman_rho": 0.866,
+        "Spearman_p": 0.3333
+      },
+      {
+        "Primary_Sector": "Wellness",
+        "N_Sequenced": 3,
+        "Mean_Age": 2.33,
+        "Median_Age": 3.0,
+        "Mean_Round_Order": 4.67,
+        "Pearson_r": 0.9707,
+        "Pearson_p": 0.1544,
+        "Spearman_rho": 0.866,
+        "Spearman_p": 0.3333
+      }
+    ],
+    "corr_by_industry": [
+      {
+        "Industry": "IT & ITES",
+        "N_Sequenced": 229,
+        "Mean_Age": 5.26,
+        "Median_Age": 5.0,
+        "Pearson_r": 0.5016,
+        "Pearson_p": 0.0,
+        "Spearman_rho": 0.5634,
+        "Spearman_p": 0.0
+      },
+      {
+        "Industry": "Healthcare & Life Sciences",
+        "N_Sequenced": 12,
+        "Mean_Age": 5.5,
+        "Median_Age": 4.0,
+        "Pearson_r": 0.2649,
+        "Pearson_p": 0.4054,
+        "Spearman_rho": 0.3286,
+        "Spearman_p": 0.2969
+      },
+      {
+        "Industry": "FMCG",
+        "N_Sequenced": 10,
+        "Mean_Age": 6.5,
+        "Median_Age": 5.0,
+        "Pearson_r": 0.8992,
+        "Pearson_p": 0.0004,
+        "Spearman_rho": 0.9433,
+        "Spearman_p": 0.0
+      },
+      {
+        "Industry": "Energy",
+        "N_Sequenced": 8,
+        "Mean_Age": 8.0,
+        "Median_Age": 7.5,
+        "Pearson_r": 0.761,
+        "Pearson_p": 0.0283,
+        "Spearman_rho": 0.7483,
+        "Spearman_p": 0.0327
+      },
+      {
+        "Industry": "Travel & Transport",
+        "N_Sequenced": 6,
+        "Mean_Age": 4.83,
+        "Median_Age": 5.0,
+        "Pearson_r": 0.922,
+        "Pearson_p": 0.0089,
+        "Spearman_rho": 0.9706,
+        "Spearman_p": 0.0013
+      },
+      {
+        "Industry": "Education",
+        "N_Sequenced": 5,
+        "Mean_Age": 8.6,
+        "Median_Age": 10.0,
+        "Pearson_r": 0.9408,
+        "Pearson_p": 0.0172,
+        "Spearman_rho": 0.9177,
+        "Spearman_p": 0.028
+      },
+      {
+        "Industry": "Shipping & Logistics",
+        "N_Sequenced": 5,
+        "Mean_Age": 5.0,
+        "Median_Age": 5.0,
+        "Pearson_r": 0.3563,
+        "Pearson_p": 0.5561,
+        "Spearman_rho": 0.5,
+        "Spearman_p": 0.391
+      },
+      {
+        "Industry": "Manufacturing",
+        "N_Sequenced": 4,
+        "Mean_Age": 2.25,
+        "Median_Age": 2.5,
+        "Pearson_r": 0.5222,
+        "Pearson_p": 0.4778,
+        "Spearman_rho": 0.5443,
+        "Spearman_p": 0.4557
+      },
+      {
+        "Industry": "Other Services",
+        "N_Sequenced": 4,
+        "Mean_Age": 9.75,
+        "Median_Age": 9.0,
+        "Pearson_r": 0.5287,
+        "Pearson_p": 0.4713,
+        "Spearman_rho": 0.5,
+        "Spearman_p": 0.5
+      },
+      {
+        "Industry": "BFSI",
+        "N_Sequenced": 3,
+        "Mean_Age": 7.0,
+        "Median_Age": 5.0,
+        "Pearson_r": 0.9972,
+        "Pearson_p": 0.0479,
+        "Spearman_rho": 1.0,
+        "Spearman_p": 0.0
+      },
+      {
+        "Industry": "Retail",
+        "N_Sequenced": 3,
+        "Mean_Age": 2.0,
+        "Median_Age": 2.0,
+        "Pearson_r": 0.866,
+        "Pearson_p": 0.3333,
+        "Spearman_rho": 0.866,
+        "Spearman_p": 0.3333
+      }
+    ],
+    "age_by_round": [
+      {
+        "Round_Order": 0.0,
+        "Round(By Series)": "Seed",
+        "N": 60,
+        "Mean_Age": 3.03,
+        "Median_Age": 2.0
+      },
+      {
+        "Round_Order": 1.0,
+        "Round(By Series)": "Pre-Series A",
+        "N": 12,
+        "Mean_Age": 3.17,
+        "Median_Age": 3.0
+      },
+      {
+        "Round_Order": 2.0,
+        "Round(By Series)": "Series A",
+        "N": 73,
+        "Mean_Age": 4.53,
+        "Median_Age": 4.0
+      },
+      {
+        "Round_Order": 3.0,
+        "Round(By Series)": "Pre-Series B",
+        "N": 2,
+        "Mean_Age": 5.5,
+        "Median_Age": 5.5
+      },
+      {
+        "Round_Order": 4.0,
+        "Round(By Series)": "Series B",
+        "N": 60,
+        "Mean_Age": 5.72,
+        "Median_Age": 5.0
+      },
+      {
+        "Round_Order": 5.0,
+        "Round(By Series)": "Pre-Series C",
+        "N": 1,
+        "Mean_Age": 9.0,
+        "Median_Age": 9.0
+      },
+      {
+        "Round_Order": 6.0,
+        "Round(By Series)": "Series C",
+        "N": 41,
+        "Mean_Age": 7.59,
+        "Median_Age": 6.0
+      },
+      {
+        "Round_Order": 7.0,
+        "Round(By Series)": "Series D",
+        "N": 26,
+        "Mean_Age": 7.62,
+        "Median_Age": 8.0
+      },
+      {
+        "Round_Order": 8.0,
+        "Round(By Series)": "Series E",
+        "N": 5,
+        "Mean_Age": 8.4,
+        "Median_Age": 7.0
+      },
+      {
+        "Round_Order": 9.0,
+        "Round(By Series)": "Series F",
+        "N": 10,
+        "Mean_Age": 9.8,
+        "Median_Age": 8.0
+      },
+      {
+        "Round_Order": 10.0,
+        "Round(By Series)": "Series G",
+        "N": 3,
+        "Mean_Age": 10.67,
+        "Median_Age": 10.0
+      },
+      {
+        "Round_Order": 11.0,
+        "Round(By Series)": "Series H",
+        "N": 2,
+        "Mean_Age": 12.5,
+        "Median_Age": 12.5
+      },
+      {
+        "Round_Order": 12.0,
+        "Round(By Series)": "Series I",
+        "N": 1,
+        "Mean_Age": 7.0,
+        "Median_Age": 7.0
+      },
+      {
+        "Round_Order": 13.0,
+        "Round(By Series)": "Series J",
+        "N": 1,
+        "Mean_Age": 8.0,
+        "Median_Age": 8.0
+      }
+    ]
+  },
+  "step5": {
+    "m1_levels_all": {
+      "nobs": 193,
+      "r2": 0.0961,
+      "adj_r2": 0.0305,
+      "f_stat": 0.71,
+      "f_pval": 0.7489087316227323,
+      "params": {
+        "Intercept": -812.482,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": -142.1733,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 87.6057,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": -452.122,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 3291.6673,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": -110.5081,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 690.3185,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 243.3134,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": -647.194,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": -173.2801,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 1133.63,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": -330.0193,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": -150.9496,
+        "Age": 141.1094
+      },
+      "bse": {
+        "Intercept": 841.6432,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 543.86,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 336.1028,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 826.5382,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 3268.5217,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 303.7771,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 689.7948,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 526.0538,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 1105.8387,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 326.6464,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 1138.7577,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 537.2095,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 779.2563,
+        "Age": 144.6098
+      },
+      "tvalues": {
+        "Intercept": -0.965,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": -0.261,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.261,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": -0.547,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 1.007,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": -0.364,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 1.001,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.463,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": -0.585,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": -0.53,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 0.995,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": -0.614,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": -0.194,
+        "Age": 0.976
+      },
+      "pvalues": {
+        "Intercept": 0.3343685184886189,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.7937723371264805,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.7943612459735243,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.5843741147299804,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.3138956850370569,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.7160221843636182,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.3169432118062837,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.6437043059732658,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 0.5583784866686672,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 0.59577768119962,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 0.3194945165016332,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 0.5390029046171143,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 0.8464030646993314,
+        "Age": 0.3291662331044939
+      }
+    },
+    "m2_levels_nojio_ctrl": {
+      "nobs": 189,
+      "r2": 0.7438,
+      "adj_r2": 0.7183,
+      "f_stat": 42.98,
+      "f_pval": 1.2340125724940622e-52,
+      "params": {
+        "Intercept": -54.206,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": -14.3198,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": -22.5947,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": -48.7058,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 101.7975,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": -25.0738,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 75.8523,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": -115.6808,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 217.2855,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 7.9699,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 28.7335,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": -4.7857,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 57.7787,
+        "C(Deal_Year_str)[T.2020]": 24.909,
+        "C(Deal_Year_str)[T.2021]": 29.0275,
+        "Age": 8.02,
+        "Q('Amount(US$M)')": 1.9052,
+        "EBITDA": -0.3674
+      },
+      "bse": {
+        "Intercept": 31.6696,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 44.3961,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 26.9559,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 69.8877,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 90.96,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 108.1617,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 84.7315,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 66.4021,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 183.9606,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 19.6926,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 32.8439,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 36.2147,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 72.7959,
+        "C(Deal_Year_str)[T.2020]": 31.6669,
+        "C(Deal_Year_str)[T.2021]": 42.1847,
+        "Age": 5.7179,
+        "Q('Amount(US$M)')": 0.3868,
+        "EBITDA": 0.0693
+      },
+      "tvalues": {
+        "Intercept": -1.712,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": -0.323,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": -0.838,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": -0.697,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 1.119,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": -0.232,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.895,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": -1.742,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 1.181,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 0.405,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 0.875,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": -0.132,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 0.794,
+        "C(Deal_Year_str)[T.2020]": 0.787,
+        "C(Deal_Year_str)[T.2021]": 0.688,
+        "Age": 1.403,
+        "Q('Amount(US$M)')": 4.926,
+        "EBITDA": -5.302
+      },
+      "pvalues": {
+        "Intercept": 0.0869689124119008,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.7470388918113009,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.4019118605609363,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.4858562871039327,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.26307799769801765,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.8166792681150244,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.37067611956208824,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.08148639469159115,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 0.23754232509288908,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 0.6856863404888511,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 0.3816564849878591,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 0.8948663718659706,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 0.4273651288542477,
+        "C(Deal_Year_str)[T.2020]": 0.4315195049274648,
+        "C(Deal_Year_str)[T.2021]": 0.4913860038357635,
+        "Age": 0.16072951909591526,
+        "Q('Amount(US$M)')": 8.390762780057706e-07,
+        "EBITDA": 1.1475843929138969e-07
+      }
+    },
+    "m3_ln_all": {
+      "nobs": 193,
+      "r2": 0.5662,
+      "adj_r2": 0.5347,
+      "f_stat": 17.33,
+      "f_pval": 2.0503733222607533e-25,
+      "params": {
+        "Intercept": -0.4732,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 1.0178,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.3209,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": -0.1021,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 1.3902,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.3534,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 1.1298,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": -0.3381,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 1.0775,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 0.6312,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 2.3507,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 3.2693,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 4.299,
+        "Age": 0.1654
+      },
+      "bse": {
+        "Intercept": 0.4351,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 1.1868,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.6527,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.5257,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.5379,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.4551,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.5916,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.8914,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 1.3814,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 0.4612,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 0.4993,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 0.4599,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 0.5199,
+        "Age": 0.0532
+      },
+      "tvalues": {
+        "Intercept": -1.088,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.858,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.492,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": -0.194,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 2.585,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.777,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 1.91,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": -0.379,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 0.78,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 1.369,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 4.708,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 7.108,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 8.269,
+        "Age": 3.11
+      },
+      "pvalues": {
+        "Intercept": 0.2768056294735626,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.3911528109229784,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.6230179337306736,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.8459892092122157,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.00974684218491996,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.43744642397025013,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.0561508109447499,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.7044322035044892,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 0.43541489308125425,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 0.17112648271408182,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 2.5001098121412457e-06,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 1.174538288539284e-12,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 1.3537119264890396e-16,
+        "Age": 0.0018718130085668197
+      }
+    },
+    "m4_ln_seq_ctrl_hc3": {
+      "nobs": 183,
+      "r2": 0.6724,
+      "adj_r2": 0.6471,
+      "f_stat": 27.17,
+      "f_pval": 8.06115876831493e-35,
+      "params": {
+        "Intercept": 0.148,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.9478,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.3905,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.0009,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.7419,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.7053,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 1.1459,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": -0.2073,
+        "C(Deal_Year_str)[T.2020]": 0.0984,
+        "C(Deal_Year_str)[T.2021]": 0.2234,
+        "Age": 0.1238,
+        "Round_Order": 0.3973,
+        "ln_Amt": 0.3871,
+        "Loss_Making": -1.0102
+      },
+      "bse": {
+        "Intercept": 0.4273,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.7826,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.3917,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.6621,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.4401,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.8439,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.497,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.8873,
+        "C(Deal_Year_str)[T.2020]": 0.3244,
+        "C(Deal_Year_str)[T.2021]": 0.2942,
+        "Age": 0.0429,
+        "Round_Order": 0.0969,
+        "ln_Amt": 0.171,
+        "Loss_Making": 0.3035
+      },
+      "tvalues": {
+        "Intercept": 0.346,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 1.211,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.997,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.001,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 1.686,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.836,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 2.305,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": -0.234,
+        "C(Deal_Year_str)[T.2020]": 0.303,
+        "C(Deal_Year_str)[T.2021]": 0.759,
+        "Age": 2.887,
+        "Round_Order": 4.098,
+        "ln_Amt": 2.263,
+        "Loss_Making": -3.328
+      },
+      "pvalues": {
+        "Intercept": 0.7290414371776747,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.22583596314035248,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.31874107404633656,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.9988694788706679,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.09186366070029028,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.4032784916195633,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.021146244379177913,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.8152658711468068,
+        "C(Deal_Year_str)[T.2020]": 0.7617538119151475,
+        "C(Deal_Year_str)[T.2021]": 0.447610988043351,
+        "Age": 0.0038940550244201486,
+        "Round_Order": 4.160968059970854e-05,
+        "ln_Amt": 0.023621414495254053,
+        "Loss_Making": 0.0008740772385121435
+      }
+    },
+    "m4c_ln_seq_ctrl_cluster": {
+      "nobs": 183,
+      "r2": 0.6724,
+      "adj_r2": 0.6471,
+      "f_stat": 25.29,
+      "f_pval": 3.5442753940077706e-31,
+      "params": {
+        "Intercept": 0.148,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.9478,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.3905,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.0009,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.7419,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.7053,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 1.1459,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": -0.2073,
+        "C(Deal_Year_str)[T.2020]": 0.0984,
+        "C(Deal_Year_str)[T.2021]": 0.2234,
+        "Age": 0.1238,
+        "Round_Order": 0.3973,
+        "ln_Amt": 0.3871,
+        "Loss_Making": -1.0102
+      },
+      "bse": {
+        "Intercept": 0.4108,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.6214,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.3865,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.5342,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.4093,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.6633,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.4782,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.7867,
+        "C(Deal_Year_str)[T.2020]": 0.2871,
+        "C(Deal_Year_str)[T.2021]": 0.2792,
+        "Age": 0.0379,
+        "Round_Order": 0.0836,
+        "ln_Amt": 0.145,
+        "Loss_Making": 0.3096
+      },
+      "tvalues": {
+        "Intercept": 0.36,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 1.525,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 1.01,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.002,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 1.813,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 1.063,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 2.396,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": -0.264,
+        "C(Deal_Year_str)[T.2020]": 0.343,
+        "C(Deal_Year_str)[T.2021]": 0.8,
+        "Age": 3.268,
+        "Round_Order": 4.752,
+        "ln_Amt": 2.669,
+        "Loss_Making": -3.263
+      },
+      "pvalues": {
+        "Intercept": 0.71865159969065,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.12716067056252192,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.3122802524560059,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.9985986645210653,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.0698858403722421,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.287641874131649,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.01657386358296258,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.7921424340965999,
+        "C(Deal_Year_str)[T.2020]": 0.7318843289587027,
+        "C(Deal_Year_str)[T.2021]": 0.42366663859310616,
+        "Age": 0.001082711028726852,
+        "Round_Order": 2.0151844647483292e-06,
+        "ln_Amt": 0.007609155500712088,
+        "Loss_Making": 0.0011015673608090089
+      }
+    },
+    "m5_ln_sec_ctrl_nojio": {
+      "nobs": 189,
+      "r2": 0.6928,
+      "adj_r2": 0.6622,
+      "f_stat": 25.59,
+      "f_pval": 2.850488186386995e-38,
+      "params": {
+        "Intercept": 1.0374,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.B2B Software]": -1.2493,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.E-Commerce]": 0.8068,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.IT Products]": 0.2285,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Internet]": -0.781,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Logistics Services]": 0.7858,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Mobile App]": -0.7828,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Personal Care]": 0.2058,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 1.8267,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 0.1149,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 1.6149,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 2.0259,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 2.5091,
+        "C(Deal_Year_str)[T.2020]": 0.442,
+        "C(Deal_Year_str)[T.2021]": 0.3697,
+        "Age": 0.1143,
+        "ln_Amt": 0.4072,
+        "Loss_Making": -1.1766
+      },
+      "bse": {
+        "Intercept": 0.4642,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.B2B Software]": 0.384,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.E-Commerce]": 0.3303,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.IT Products]": 0.5786,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Internet]": 0.3519,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Logistics Services]": 0.5837,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Mobile App]": 0.3724,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Personal Care]": 0.5455,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 1.3132,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 0.392,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 0.4569,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 0.5064,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 0.5528,
+        "C(Deal_Year_str)[T.2020]": 0.2987,
+        "C(Deal_Year_str)[T.2021]": 0.2832,
+        "Age": 0.035,
+        "ln_Amt": 0.1035,
+        "Loss_Making": 0.2686
+      },
+      "tvalues": {
+        "Intercept": 2.235,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.B2B Software]": -3.253,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.E-Commerce]": 2.442,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.IT Products]": 0.395,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Internet]": -2.219,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Logistics Services]": 1.346,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Mobile App]": -2.102,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Personal Care]": 0.377,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 1.391,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 0.293,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 3.534,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 4.001,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 4.539,
+        "C(Deal_Year_str)[T.2020]": 1.479,
+        "C(Deal_Year_str)[T.2021]": 1.306,
+        "Age": 3.268,
+        "ln_Amt": 3.934,
+        "Loss_Making": -4.38
+      },
+      "pvalues": {
+        "Intercept": 0.025441813648405975,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.B2B Software]": 0.0011409897191525715,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.E-Commerce]": 0.014590942101456878,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.IT Products]": 0.6929057985849172,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Internet]": 0.026484414811657628,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Logistics Services]": 0.17826438099933617,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Mobile App]": 0.03554950404906238,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Personal Care]": 0.7059387211247594,
+        "C(Round_Grp, Treatment('Seed'))[T.Non-Seq (Equity/Debt/Other)]": 0.16422547859772818,
+        "C(Round_Grp, Treatment('Seed'))[T.Series A / Pre-A]": 0.7694896910687992,
+        "C(Round_Grp, Treatment('Seed'))[T.Series B / Pre-B]": 0.00040887374732088825,
+        "C(Round_Grp, Treatment('Seed'))[T.Series C / Pre-C]": 6.312962398273209e-05,
+        "C(Round_Grp, Treatment('Seed'))[T.Series D+]": 5.6538900641588735e-06,
+        "C(Deal_Year_str)[T.2020]": 0.13903224936296144,
+        "C(Deal_Year_str)[T.2021]": 0.19170292991852966,
+        "Age": 0.0010816351095636223,
+        "ln_Amt": 8.346572964445839e-05,
+        "Loss_Making": 1.18802433351839e-05
+      }
+    },
+    "m7_ln_sec_round_ctrl": {
+      "nobs": 183,
+      "r2": 0.7221,
+      "adj_r2": 0.7007,
+      "f_stat": 37.26,
+      "f_pval": 7.950180059798e-43,
+      "params": {
+        "Intercept": 0.879,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.B2B Software]": -1.3279,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.E-Commerce]": 0.7432,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.IT Products]": 0.2142,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Internet]": -0.5895,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Logistics Services]": 0.7824,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Mobile App]": -0.8968,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Personal Care]": -0.1691,
+        "C(Deal_Year_str)[T.2020]": 0.3014,
+        "C(Deal_Year_str)[T.2021]": 0.3719,
+        "Age": 0.1287,
+        "Round_Order": 0.3579,
+        "ln_Amt": 0.3776,
+        "Loss_Making": -1.1892
+      },
+      "bse": {
+        "Intercept": 0.3574,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.B2B Software]": 0.3049,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.E-Commerce]": 0.3414,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.IT Products]": 0.6165,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Internet]": 0.3473,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Logistics Services]": 0.6027,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Mobile App]": 0.3713,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Personal Care]": 0.578,
+        "C(Deal_Year_str)[T.2020]": 0.2895,
+        "C(Deal_Year_str)[T.2021]": 0.267,
+        "Age": 0.0354,
+        "Round_Order": 0.0879,
+        "ln_Amt": 0.156,
+        "Loss_Making": 0.261
+      },
+      "tvalues": {
+        "Intercept": 2.46,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.B2B Software]": -4.355,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.E-Commerce]": 2.177,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.IT Products]": 0.347,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Internet]": -1.697,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Logistics Services]": 1.298,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Mobile App]": -2.415,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Personal Care]": -0.293,
+        "C(Deal_Year_str)[T.2020]": 1.041,
+        "C(Deal_Year_str)[T.2021]": 1.393,
+        "Age": 3.641,
+        "Round_Order": 4.073,
+        "ln_Amt": 2.42,
+        "Loss_Making": -4.556
+      },
+      "pvalues": {
+        "Intercept": 0.01390507539957312,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.B2B Software]": 1.3300300961553659e-05,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.E-Commerce]": 0.02947955717359174,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.IT Products]": 0.728221185527258,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Internet]": 0.08961396352685239,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Logistics Services]": 0.19426284083268552,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Mobile App]": 0.015721506072914438,
+        "C(Sec_Grp, Treatment('Other Sectors'))[T.Personal Care]": 0.7698161780813875,
+        "C(Deal_Year_str)[T.2020]": 0.2978395281638748,
+        "C(Deal_Year_str)[T.2021]": 0.16361801223721795,
+        "Age": 0.0002715343431892762,
+        "Round_Order": 4.635069202540162e-05,
+        "ln_Amt": 0.01552124164880872,
+        "Loss_Making": 5.211475373775707e-06
+      }
+    },
+    "m_uniq_latest": {
+      "nobs": 141,
+      "r2": 0.6951,
+      "adj_r2": 0.6639,
+      "f_stat": 21.81,
+      "f_pval": 2.237333116288605e-26,
+      "params": {
+        "Intercept": 0.1595,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.9699,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.4456,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.0822,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.8222,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 1.2276,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.8628,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.079,
+        "C(Deal_Year_str)[T.2020]": 0.1078,
+        "C(Deal_Year_str)[T.2021]": 0.0637,
+        "Age": 0.1204,
+        "Round_Order": 0.3257,
+        "ln_Amt": 0.5103,
+        "Loss_Making": -0.9013
+      },
+      "bse": {
+        "Intercept": 0.517,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.7753,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.6487,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.8256,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.4551,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 1.6184,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.5493,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 1.4453,
+        "C(Deal_Year_str)[T.2020]": 0.3973,
+        "C(Deal_Year_str)[T.2021]": 0.3568,
+        "Age": 0.0445,
+        "Round_Order": 0.0979,
+        "ln_Amt": 0.1703,
+        "Loss_Making": 0.3407
+      },
+      "tvalues": {
+        "Intercept": 0.308,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 1.251,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.687,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.1,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 1.807,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.758,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 1.571,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.055,
+        "C(Deal_Year_str)[T.2020]": 0.271,
+        "C(Deal_Year_str)[T.2021]": 0.179,
+        "Age": 2.705,
+        "Round_Order": 3.326,
+        "ln_Amt": 2.996,
+        "Loss_Making": -2.645
+      },
+      "pvalues": {
+        "Intercept": 0.7577408427833358,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Energy]": 0.21093939054243505,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.FMCG]": 0.49219543002268706,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Healthcare & Life Sciences]": 0.9206515561942364,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Industries]": 0.07083165673216113,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Other Services]": 0.4481609689514643,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Shipping & Logistics]": 0.11626448019119963,
+        "C(Ind_Grp, Treatment('IT & ITES'))[T.Travel & Transport]": 0.9564365961531047,
+        "C(Deal_Year_str)[T.2020]": 0.786034648081029,
+        "C(Deal_Year_str)[T.2021]": 0.8582286931921317,
+        "Age": 0.006830356258845267,
+        "Round_Order": 0.0008801758702418369,
+        "ln_Amt": 0.002735581687168719,
+        "Loss_Making": 0.008160256453345064
+      }
+    },
+    "vif": [
+      {
+        "Variable": "const",
+        "VIF": 1.0
+      },
+      {
+        "Variable": "Age",
+        "VIF": 1.308
+      },
+      {
+        "Variable": "Round_Order",
+        "VIF": 2.618
+      },
+      {
+        "Variable": "ln_Amt",
+        "VIF": 2.303
+      },
+      {
+        "Variable": "Loss_Making",
+        "VIF": 1.119
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+# Python environment & cache
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# macOS & Microsoft Office temp files
+.DS_Store
+~$*
+
+# Raw assessment input files (kept local; place TestDataFile1-3.xlsx in data/ to re-run)
+data/*.xlsx
+
+# Local PowerPoint rendering previews
+outputs/slide_previews/
