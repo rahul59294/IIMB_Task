@@ -13,3 +13,4 @@ data/*.xlsx
 
 # Local PowerPoint rendering previews
 outputs/slide_previews/
+outputs/iimb_preview/

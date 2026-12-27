@@ -4,9 +4,8 @@
 Clean, concise Python analysis, charts, Excel workbook, and 5-slide presentation prepared for the **Research Associate** task at **The Tony James Centre for Private Equity and Venture Capital, IIM Bangalore**.
 
 ### Files
-- **Final Deck (5 slides):** [`IIMB_PE_VC_Research_Associate_Assessment.pptx`](IIMB_PE_VC_Research_Associate_Assessment.pptx)
+- **Final Deck (5 slides):** [`iimb.pptx`](iimb.pptx)
 - **Analysis & Charts Script:** [`scripts/analysis.py`](scripts/analysis.py) — Steps 1–5, Excel/JSON export, and 6 charts
-- **Presentation Builder:** [`scripts/make_ppt.py`](scripts/make_ppt.py) — Builds the clean 5-slide PPTX from `outputs/summary.json`
 - **Results Workbook (9 sheets):** [`outputs/IIMB_PE_VC_Analysis_Results.xlsx`](outputs/IIMB_PE_VC_Analysis_Results.xlsx)
 - **Merged Dataset (314 deals):** [`outputs/merged_pe_deals_2019_2021.csv`](outputs/merged_pe_deals_2019_2021.csv)
 
@@ -26,8 +25,7 @@ Raw assessment files (`TestDataFile1–3.xlsx`) are excluded via `.gitignore`. P
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python scripts/analysis.py
-python scripts/make_ppt.py
 ```
 
 ### LLM / AI Disclosure
-Google Antigravity (Gemini) assisted with Python scripting, charting, and slide formatting. All datasets, outputs, and interpretations were verified against the raw Excel files.
+Google Antigravity (Gemini) assisted with Python scripting and chart generation. All datasets, outputs, and interpretations were verified against the raw Excel files.
