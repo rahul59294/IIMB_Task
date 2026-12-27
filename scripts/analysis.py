@@ -61,9 +61,9 @@ df["Deal_Year"] = df["Date"].dt.year
 df["Age"] = df["Deal_Year"] - df["Year Founded"]
 
 ROUND_MAP = {
-    "Seed": 0, "Pre-Series A": 1, "Series A": 2, "Pre-Series B": 3, "Series B": 4,
-    "Pre-Series C": 5, "Series C": 6, "Series D": 7, "Series E": 8, "Series F": 9,
-    "Series G": 10, "Series H": 11, "Series I": 12, "Series J": 13,
+    "Seed": 0, "Pre-Series A": 0.5, "Series A": 1, "Pre-Series B": 1.5, "Series B": 2,
+    "Pre-Series C": 2.5, "Series C": 3, "Series D": 4, "Series E": 5, "Series F": 6,
+    "Series G": 7, "Series H": 8, "Series I": 9, "Series J": 10,
 }
 df["Round_Order"] = df["Round(By Series)"].map(ROUND_MAP)
 
@@ -144,8 +144,9 @@ corr_sec = pd.DataFrame(corr_rows).sort_values("Spearman_rho", ascending=True).r
 # ---------------------------------------------------------------------
 df_reg = df.copy()
 df_reg["Rev"] = df_reg["Revenue (INR Cr)"]
+df_reg["Amt"] = df_reg["Amount(US$M)"]
 df_reg["ln_Rev"] = np.log(df_reg["Rev"])
-df_reg["ln_Amt"] = np.log(df_reg["Amount(US$M)"])
+df_reg["ln_Amt"] = np.log(df_reg["Amt"])
 df_reg["Loss_Making"] = np.where(df_reg["EBITDA (INR Cr)"].notna(),
                                  (df_reg["EBITDA (INR Cr)"] < 0).astype(float), np.nan)
 df_reg["Deal_Year_str"] = df_reg["Deal_Year"].astype(str)
@@ -156,16 +157,35 @@ df_reg["Ind_Grp"] = df_reg["Industry"].where(df_reg["Industry"].isin(top_ind[top
 top_sec = df_reg.dropna(subset=["Rev"])["Primary_Sector"].value_counts()
 df_reg["Sec_Grp"] = df_reg["Primary_Sector"].where(df_reg["Primary_Sector"].isin(top_sec[top_sec >= 5].index), "Other")
 
-d_all = df_reg.dropna(subset=["Rev", "Age"])
-d_log = df_reg.dropna(subset=["ln_Rev", "Age", "Round_Order", "ln_Amt", "Loss_Making"])
+d_log = df_reg.dropna(subset=["ln_Rev", "Age", "Round_Order", "ln_Amt", "Loss_Making"]).copy()
+d_log_nojio = d_log[d_log["Company"] != "Jio Platforms"].copy()
 
-m_levels = smf.ols("Rev ~ Age + C(Ind_Grp, Treatment('IT & ITES')) + C(Deal_Year_str)",
-                   data=d_all).fit(cov_type="HC3")
-m_log = smf.ols(
+# Separate Industry and Sector log-linear models (avoids nesting collinearity)
+m_log_sec = smf.ols(
     "ln_Rev ~ Age + Round_Order + ln_Amt + Loss_Making + "
     "C(Sec_Grp, Treatment('Other')) + C(Deal_Year_str)",
     data=d_log
 ).fit(cov_type="HC3")
+
+m_log_ind = smf.ols(
+    "ln_Rev ~ Age + Round_Order + ln_Amt + Loss_Making + "
+    "C(Ind_Grp, Treatment('IT & ITES')) + C(Deal_Year_str)",
+    data=d_log
+).fit(cov_type="HC3")
+
+# Apples-to-apples outlier robustness check (identical controls, Levels vs Log, with/without Jio)
+f_ctrl_lev = "Rev ~ Age + Round_Order + Amt + Loss_Making + C(Sec_Grp, Treatment('Other')) + C(Deal_Year_str)"
+f_ctrl_log = "ln_Rev ~ Age + Round_Order + Amt + Loss_Making + C(Sec_Grp, Treatment('Other')) + C(Deal_Year_str)"
+jio_check = pd.DataFrame([
+    {"Spec": "Levels (Rev), All",     "Sample": "With Jio", "N": int(len(d_log)),
+     "Adj_R2": round(smf.ols(f_ctrl_lev, data=d_log).fit(cov_type="HC3").rsquared_adj, 3)},
+    {"Spec": "Levels (Rev), ex-Jio",  "Sample": "No Jio",   "N": int(len(d_log_nojio)),
+     "Adj_R2": round(smf.ols(f_ctrl_lev, data=d_log_nojio).fit(cov_type="HC3").rsquared_adj, 3)},
+    {"Spec": "Log (ln Rev), All",     "Sample": "With Jio", "N": int(len(d_log)),
+     "Adj_R2": round(smf.ols(f_ctrl_log, data=d_log).fit(cov_type="HC3").rsquared_adj, 3)},
+    {"Spec": "Log (ln Rev), ex-Jio",  "Sample": "No Jio",   "N": int(len(d_log_nojio)),
+     "Adj_R2": round(smf.ols(f_ctrl_log, data=d_log_nojio).fit(cov_type="HC3").rsquared_adj, 3)},
+])
 
 # Save clean multi-sheet Excel workbook
 with pd.ExcelWriter("outputs/IIMB_PE_VC_Analysis_Results.xlsx", engine="openpyxl") as xw:
@@ -176,12 +196,13 @@ with pd.ExcelWriter("outputs/IIMB_PE_VC_Analysis_Results.xlsx", engine="openpyxl
     sec_summary.to_excel(xw, sheet_name="3c_All_Sectors", index=False)
     age_by_ind.to_excel(xw, sheet_name="4a_Age_by_Industry", index=False)
     corr_sec.to_excel(xw, sheet_name="4b_Age_Round_Corr", index=False)
-    pd.DataFrame({"Term": m_levels.params.index, "Coef": m_levels.params.values,
-                  "SE_HC3": m_levels.bse.values, "p_value": m_levels.pvalues.values}
-                 ).to_excel(xw, sheet_name="5a_OLS_Levels", index=False)
-    pd.DataFrame({"Term": m_log.params.index, "Coef": m_log.params.values,
-                  "SE_HC3": m_log.bse.values, "p_value": m_log.pvalues.values}
-                 ).to_excel(xw, sheet_name="5b_OLS_LogLinear", index=False)
+    pd.DataFrame({"Term": m_log_sec.params.index, "Coef": m_log_sec.params.values,
+                  "SE_HC3": m_log_sec.bse.values, "p_value": m_log_sec.pvalues.values}
+                 ).to_excel(xw, sheet_name="5a_OLS_Log_Sector", index=False)
+    pd.DataFrame({"Term": m_log_ind.params.index, "Coef": m_log_ind.params.values,
+                  "SE_HC3": m_log_ind.bse.values, "p_value": m_log_ind.pvalues.values}
+                 ).to_excel(xw, sheet_name="5b_OLS_Log_Industry", index=False)
+    jio_check.to_excel(xw, sheet_name="5c_Levels_vs_Log_Jio", index=False)
 
 # ---------------------------------------------------------------------
 # CHARTS (BIG FONTS, GENEROUS AIR, ZERO CLUTTER)
@@ -252,10 +273,10 @@ fig.savefig("outputs/charts/s3_top_sectors.png")
 plt.close(fig)
 
 # 4. Slide 4 Left: Age Progression by Round Series
-rounds = [(0, "Seed"), (2, "Ser A"), (4, "Ser B"), (6, "Ser C"), (7, "Ser D"), (8, "Ser E"), (9, "Ser F"), (10, "G+")]
+rounds = [(0, "Seed"), (1, "Ser A"), (2, "Ser B"), (3, "Ser C"), (4, "Ser D"), (5, "Ser E"), (6, "Ser F"), (7, "G+")]
 xs, meds, q25s, q75s, lbls = [], [], [], [], []
 for idx, (ro, lbl) in enumerate(rounds):
-    vals = df_seq.loc[df_seq["Round_Order"] >= 10, "Age"] if ro == 10 else df_seq.loc[df_seq["Round_Order"] == ro, "Age"]
+    vals = df_seq.loc[df_seq["Round_Order"] >= 7, "Age"] if ro == 7 else df_seq.loc[df_seq["Round_Order"] == ro, "Age"]
     xs.append(idx); lbls.append(f"{lbl}\n(n={len(vals)})")
     meds.append(np.median(vals)); q25s.append(np.percentile(vals, 25)); q75s.append(np.percentile(vals, 75))
 
@@ -305,7 +326,7 @@ key_terms = [
 ]
 fp_rows = []
 for k, lbl in key_terms:
-    b, se, p = m_log.params[k], m_log.bse[k], m_log.pvalues[k]
+    b, se, p = m_log_sec.params[k], m_log_sec.bse[k], m_log_sec.pvalues[k]
     fp_rows.append((lbl, b, b - 1.96 * se, b + 1.96 * se, p))
 fp_rows.sort(key=lambda x: x[1])
 
@@ -326,9 +347,13 @@ ax.set_xlim(-2.95, 2.35)
 ax.xaxis.grid(True, color=GRID, linewidth=0.8, zorder=0)
 ax.spines[["top", "right"]].set_visible(False)
 ax.set_xlabel("Effect on ln(Revenue)  |  95% CI (HC3 Robust SEs)", fontsize=9.8, fontweight="bold", color=MUTED)
-ax.set_title("Key Drivers of Revenue  (Log-Linear OLS, n = 183)", loc="left", x=-0.30, fontsize=11.0, pad=12)
+ax.set_title("Key Drivers of Revenue  (Sector Log-Linear OLS, n = 183)", loc="left", x=-0.34, fontsize=10.6, pad=12)
 fig.subplots_adjust(left=0.35, right=0.96, top=0.89, bottom=0.16)
 fig.savefig("outputs/charts/s5_drivers.png")
 plt.close(fig)
 
+print(f"Pearson r={pearson_all.statistic:.3f}, Spearman rho={spearman_all.statistic:.3f}")
+print(f"Log-Sector   Adj.R2={m_log_sec.rsquared_adj:.3f} | Age={m_log_sec.params['Age']:+.3f} | Round={m_log_sec.params['Round_Order']:+.3f} ({(np.exp(m_log_sec.params['Round_Order'])-1)*100:+.1f}%)")
+print(f"Log-Industry Adj.R2={m_log_ind.rsquared_adj:.3f} | Age={m_log_ind.params['Age']:+.3f} | Round={m_log_ind.params['Round_Order']:+.3f} ({(np.exp(m_log_ind.params['Round_Order'])-1)*100:+.1f}%)")
+print(jio_check.to_string(index=False))
 print("Done! Saved Excel workbook and 6 clean charts.")
