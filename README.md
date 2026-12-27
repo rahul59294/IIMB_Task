@@ -5,9 +5,9 @@ Clean, concise Python analysis, charts, Excel workbook, and 5-slide presentation
 
 ### Files
 - **Final Deck (5 slides):** [`iimb.pptx`](iimb.pptx)
-- **Analysis & Charts Script:** [`scripts/analysis.py`](scripts/analysis.py) — Steps 1–5, Excel/JSON export, and 6 charts
-- **Results Workbook (9 sheets):** [`outputs/IIMB_PE_VC_Analysis_Results.xlsx`](outputs/IIMB_PE_VC_Analysis_Results.xlsx)
-- **Merged Dataset (314 deals):** [`outputs/merged_pe_deals_2019_2021.csv`](outputs/merged_pe_deals_2019_2021.csv)
+- **Analysis & Charts Script:** [`scripts/analysis.py`](scripts/analysis.py) — Steps 1–5, Excel export, and 6 charts
+- **Results Workbook (9 sheets, incl. merged data):** [`outputs/IIMB_PE_VC_Analysis_Results.xlsx`](outputs/IIMB_PE_VC_Analysis_Results.xlsx)
+- **Charts:** [`outputs/charts/`](outputs/charts/) — 6 PNG figures used in the presentation
 
 ### Headline Summary
 | Step | Result |

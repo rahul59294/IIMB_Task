@@ -3,7 +3,6 @@ IIM Bangalore — Tony James Centre for PE & VC (RA Assessment)
 Clean, reproducible script covering Steps 1–5 and chart generation.
 """
 
-import json
 import os
 import warnings
 import numpy as np
@@ -67,7 +66,6 @@ ROUND_MAP = {
     "Series G": 10, "Series H": 11, "Series I": 12, "Series J": 13,
 }
 df["Round_Order"] = df["Round(By Series)"].map(ROUND_MAP)
-df.to_csv("outputs/merged_pe_deals_2019_2021.csv", index=False)
 
 # ---------------------------------------------------------------------
 # STEP 2: SEGREGATE INVESTORS & IDENTIFY TOP 10
@@ -184,31 +182,6 @@ with pd.ExcelWriter("outputs/IIMB_PE_VC_Analysis_Results.xlsx", engine="openpyxl
     pd.DataFrame({"Term": m_log.params.index, "Coef": m_log.params.values,
                   "SE_HC3": m_log.bse.values, "p_value": m_log.pvalues.values}
                  ).to_excel(xw, sheet_name="5b_OLS_LogLinear", index=False)
-
-# Save compact summary JSON for make_ppt.py
-summary = {
-    "n_deals": int(len(df)),
-    "n_companies": int(df["Company"].nunique()),
-    "total_usd_b": round(float(df["Amount(US$M)"].sum() / 1000), 1),
-    "ex_jio_usd_b": round(float(df.loc[df["Company"] != "Jio Platforms", "Amount(US$M)"].sum() / 1000), 1),
-    "n_named_inv": int(df_inv["Investor"].nunique()),
-    "n_rev": int(d_all.shape[0]),
-    "mean_age": round(float(df["Age"].mean()), 1),
-    "median_age": round(float(df["Age"].median()), 1),
-    "pearson_r": round(float(pearson_all.statistic), 2),
-    "spearman_rho": round(float(spearman_all.statistic), 2),
-    "m_levels": {"n": int(m_levels.nobs), "r2": round(float(m_levels.rsquared), 3),
-                 "adj_r2": round(float(m_levels.rsquared_adj), 3),
-                 "age_b": round(float(m_levels.params["Age"]), 1),
-                 "age_p": float(m_levels.pvalues["Age"])},
-    "m_log": {"n": int(m_log.nobs), "r2": round(float(m_log.rsquared), 3),
-              "adj_r2": round(float(m_log.rsquared_adj), 3),
-              "params": {k: round(float(v), 3) for k, v in m_log.params.items()},
-              "se": {k: round(float(v), 3) for k, v in m_log.bse.items()},
-              "p": {k: float(v) for k, v in m_log.pvalues.items()}},
-}
-with open("outputs/summary.json", "w") as f:
-    json.dump(summary, f, indent=2)
 
 # ---------------------------------------------------------------------
 # CHARTS (BIG FONTS, GENEROUS AIR, ZERO CLUTTER)
@@ -358,4 +331,4 @@ fig.subplots_adjust(left=0.35, right=0.96, top=0.89, bottom=0.16)
 fig.savefig("outputs/charts/s5_drivers.png")
 plt.close(fig)
 
-print("Done! Saved merged CSV, Excel workbook, summary.json, and 6 clean charts.")
+print("Done! Saved Excel workbook and 6 clean charts.")
